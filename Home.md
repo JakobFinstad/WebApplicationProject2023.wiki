@@ -1,3 +1,3 @@
 # Design Guidelines for the website
 
-![Designguidelines](https://user-images.githubusercontent.com/98453497/225404398-15a22a53-070e-4083-a07b-e0d170cb99e2.png)
+![Design Guidelines](https://user-images.githubusercontent.com/98453497/225611923-ca2e9d6c-d14b-48d7-b3bc-a2c246ba8a60.png)
